@@ -1,0 +1,9 @@
+Hello, Welcome to Python Programming!
+File saved safely with pathlib.
+Python makes file handling easy!
+Adding line 4 from a list.
+Adding line 5 from a list.
+User says: input()
+Adding line 4 from a list.
+Adding line 5 from a list.
+User says: Hello, I am Ann Trisha
